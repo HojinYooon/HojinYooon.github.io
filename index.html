@@ -41,6 +41,7 @@ section p,figcaption{font-size:.6rem !important}
   <a href="#arrival">도착 이후의 도시들 (2026)</a>
   <a href="#lights">감응하는 불빛들 (2026)</a>
   <a href="#sangkyung">상경 (2026)</a>
+<p class="copy">© 2026 Hojin Yoon. All rights reserved.</p>
 </nav>
 <main>
 
@@ -143,6 +144,16 @@ function show(){
 }
 window.addEventListener('hashchange',show);
 show();
+</script>
+<style>
+img{-webkit-user-select:none;user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none}
+.copy{position:fixed;bottom:16px;margin:0;font-size:.6rem;color:var(--sub)}
+@media (max-width:700px){.copy{position:static;margin-top:24px}}
+</style>
+<script>
+['contextmenu','dragstart'].forEach(function(t){
+  document.addEventListener(t,function(e){if(e.target.tagName==='IMG')e.preventDefault()});
+});
 </script>
 </body>
 </html>
