@@ -7,49 +7,92 @@
 <style>
 :root{--bg:#fff;--ink:#191919;--sub:#666;--line:#ddd;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--bg:#161616;--ink:#eee;--sub:#aaa;--line:#333}}
-body{margin:0;padding:24px;background:var(--bg);color:var(--ink);font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.8;word-break:keep-all}
-main{max-width:760px;margin:0 auto}
-h1{font-size:2.6rem;margin:40px 0 8px}
-h2{font-size:1.1rem;margin:72px 0 16px;border-top:1px solid var(--line);padding-top:16px}
-figure{margin:0 0 56px}
-img{max-width:100%;display:block}
-figcaption{color:var(--sub);font-size:.9rem;margin-top:8px}
+body{margin:0 auto;padding:32px 24px;max-width:1100px;display:flex;gap:40px;background:var(--bg);color:var(--ink);font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.8;word-break:keep-all}
+nav{flex:0 0 240px;align-self:flex-start;position:sticky;top:32px;font-size:.9rem}
+nav h1{font-size:1.4rem;margin:0 0 16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
 a{color:inherit}
+nav a{display:block;text-decoration:none}
+nav a:hover,nav a.on{text-decoration:underline}
+nav hr{border:0;border-top:1px solid var(--line);margin:12px 0}
+main{flex:1;min-width:0}
+section{display:none}
+section.on{display:block}
+h2{font-size:1.1rem;margin:0 0 20px}
+figure{margin:0 0 40px}
+img{max-width:100%;max-height:80vh;display:block}
+figcaption{color:var(--sub);font-size:.9rem;margin-top:8px}
+@media (max-width:700px){body{display:block}nav{position:static;margin-bottom:40px}}
 </style>
 </head>
 <body>
+<nav>
+  <h1><a href="#home">윤호진 Hojin Yoon</a></h1>
+  <a href="#profile">Profile</a>
+  <a href="#contact">Contact</a>
+  <hr>
+  <!-- 목차: 전시를 추가하려면 한 줄과 아래 section 한 덩어리를 복사하세요 -->
+  <a href="#arrival">도착 이후의 도시들 (2026)</a>
+  <a href="#lights">감응하는 불빛들 (2026)</a>
+  <a href="#sangkyung">상경 (2026)</a>
+</nav>
 <main>
-  <h1>윤호진 Hojin Yoon</h1>
-  <p>윤호진은 부산을 바탕으로 매립 이후 생긴 관계들을 기반으로 그 안에서 형성된 것들을 추적한다.<br>
-    Taking Busan as a point of departure, Hojin Yoon traces what has taken shape within the relationships shaped in the wake of land reclamation.</p>
-<h2>전시</h2>
-<figure>
-  <img src="poster.jpg" alt="도착 이후의 도시들 전시 포스터" style="width:360px">
-  <figcaption>《도착 이후의 도시들 Cities of Arrival》, 2026.10.14–10.21, 홍티아트센터, 부산</figcaption>
-</figure>
-  <h2>작품</h2>
-  <!-- 작품 하나 = figure 한 덩어리. 더 넣으려면 통째로 복사하세요 -->
-  <figure>
-    <img src="work1.jpg" alt="작품 1">
-    <figcaption>★작품 제목, 연도, 재료, 크기★</figcaption>
-  </figure>
-  <figure>
-    <img src="work2.jpg" alt="작품 2">
-    <figcaption>★작품 제목, 연도, 재료, 크기★</figcaption>
-  </figure>
-  <figure>
-    <img src="work3.jpg" alt="작품 3">
-    <figcaption>★작품 제목, 연도, 재료, 크기★</figcaption>
-  </figure>
 
+<section id="home">
+  <figure><img src="poster.jpg" alt="도착 이후의 도시들 전시 포스터"></figure>
+</section>
+
+<section id="profile">
+  <h2>Profile</h2>
+  <p>윤호진은 부산을 바탕으로 매립 이후 생긴 관계들을 기반으로 그 안에서 형성된 것들을 추적한다.</p>
+  <p>Taking Busan as a point of departure, Hojin Yoon traces what has taken shape within the relationships shaped in the wake of land reclamation.</p>
   <h2>전시 이력</h2>
-  <p>★2026, 《도착 이후의 도시들:Cities of Arrival》, 홍티아트센터, 부산★<br>
-  ★2026, 《감응하는 불빛들:Responding Lights》, 부산대학교 아트센터, 부산★<br>
-  2026, 《상경:All Roads to Seoul》, 오성빌딩, 부산</p>
+  <p>2026, 《도착 이후의 도시들: Cities of Arrival》, 홍티아트센터, 부산<br>
+  2026, 《감응하는 불빛들: Responding Lights》, 부산대학교 아트센터, 부산<br>
+  2026, 《상경: All Roads to Seoul》, 오성빌딩, 부산</p>
+</section>
 
-  <h2>연락처</h2>
+<section id="contact">
+  <h2>Contact</h2>
   <p>이메일: <a href="mailto:ghwls9967@gmail.com">ghwls9967@gmail.com</a><br>
   인스타그램: <a href="https://www.instagram.com/yoonzzinn">@yoonzzinn</a></p>
+</section>
+
+<section id="arrival">
+  <h2>《도착 이후의 도시들 Cities of Arrival》</h2>
+  <p>2026.10.14–10.21, 홍티아트센터, 부산</p>
+  <figure><img src="poster.jpg" alt="전시 포스터" style="width:360px"></figure>
+  <figure><img src="arrival1.jpg" alt="도착 이후의 도시들 1" onerror="this.parentNode.remove()"></figure>
+  <figure><img src="arrival2.jpg" alt="도착 이후의 도시들 2" onerror="this.parentNode.remove()"></figure>
+  <figure><img src="arrival3.jpg" alt="도착 이후의 도시들 3" onerror="this.parentNode.remove()"></figure>
+</section>
+
+<section id="lights">
+  <h2>《감응하는 불빛들 Responding Lights》</h2>
+  <p>2026, 부산대학교 아트센터, 부산</p>
+  <figure><img src="lights1.jpg" alt="감응하는 불빛들 1" onerror="this.parentNode.remove()"></figure>
+  <figure><img src="lights2.jpg" alt="감응하는 불빛들 2" onerror="this.parentNode.remove()"></figure>
+  <figure><img src="lights3.jpg" alt="감응하는 불빛들 3" onerror="this.parentNode.remove()"></figure>
+</section>
+
+<section id="sangkyung">
+  <h2>《상경 All Roads to Seoul》</h2>
+  <p>2026, 오성빌딩, 부산</p>
+  <figure><img src="sangkyung1.jpg" alt="상경 1" onerror="this.parentNode.remove()"></figure>
+  <figure><img src="sangkyung2.jpg" alt="상경 2" onerror="this.parentNode.remove()"></figure>
+  <figure><img src="sangkyung3.jpg" alt="상경 3" onerror="this.parentNode.remove()"></figure>
+</section>
+
 </main>
+<script>
+function show(){
+  var id=location.hash.slice(1);
+  if(!document.querySelector('section[id="'+id+'"]'))id='home';
+  document.querySelectorAll('section').forEach(function(s){s.classList.toggle('on',s.id===id)});
+  document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.hash==='#'+id)});
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',show);
+show();
+</script>
 </body>
 </html>
