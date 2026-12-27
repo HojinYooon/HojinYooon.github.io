@@ -24,6 +24,10 @@ img{max-width:100%;max-height:80vh;display:block}
 figcaption{color:var(--sub);font-size:.9rem;margin-top:8px}
 @media (max-width:700px){body{display:block}nav{position:static;margin-bottom:40px}}
 section p{font-size:.6rem;max-width:640px}
+section p,figcaption{font-size:.6rem !important}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:640px;align-items:start}
+.grid img{width:100%}
+.grid figcaption{grid-column:1/-1;margin:0}
   </style>
 </head>
 <body>
@@ -62,30 +66,25 @@ section p{font-size:.6rem;max-width:640px}
 <section id="arrival">
   <h2>《도착 이후의 도시들 Cities of Arrival》</h2>
   <p>2026.10.14–10.21, 홍티아트센터, 부산</p>
-  <figure><img src="poster.jpg" alt="전시 포스터" style="width:360px"></figure>
-  <figure>
-  <img src="arrival1.jpg" alt="전시 전경 1" style="margin-bottom:12px">
-  <img src="arrival2.jpg" alt="전시 전경 2" style="margin-bottom:12px">
-  <img src="arrival3.jpg" alt="전시 전경 3" style="margin-bottom:12px">
-  <img src="arrival4.jpg" alt="전시 전경 4">
-  <figcaption>&lt;범일동과 주변마을, 상권으로 추적해보는 여공들의 연대 에너지&gt;, 텍스트 인쇄물, 사진 인쇄물, 패브릭 2장, 싱글채널비디오, 사운드, 21분57초, 2026 (영상 협력 김해빈)</figcaption>
-</figure>"></figure>
-  <p>일제강점기 부산의 매립지에서 출발한 조선방직과 고무 산업의 공간은 노동자 수탈의 역사이자 동시에 여성 노동자들의 연대와 생활이 축적된 장소였다. 2026년 9월부터 이어진 범일동·호천마을·안창마을·미싱골목 일대의 리서치는 구술과 기록 속 여공들의 경험과 오늘의 골목·지명·구인 공고에 남은 흔적을 나란히 놓는다.</p>
-
+<figure><img src="poster.jpg" alt="전시 포스터" style="width:360px"></figure>
+<p>일제강점기 부산의 매립지에서 출발한 조선방직과 고무 산업의 공간은 노동자 수탈의 역사이자 동시에 여성 노동자들의 연대와 생활이 축적된 장소였다. 2026년 9월부터 이어진 범일동·호천마을·안창마을·미싱골목 일대의 리서치는 구술과 기록 속 여공들의 경험과 오늘의 골목·지명·구인 공고에 남은 흔적을 나란히 놓는다.</p>
 <p>그 흔적은 1917년 설립된 조선방직과 1922·1923·1930년 파업, 태화고무의 ‘시다’와 야학·조방 구술 속 공동체 기억에서 ‘조방 앞’·조방로·‘신발자재’ 간판·벽보 속 ‘시다’로 이어진다.</p>
-
 <p>이 기록은 피해와 결핍의 증명을 넘어, 교대 노동과 공동생활 속에서 형성된 주체적 연대 에너지가 오늘의 도시 풍경과 미싱골목에 어떤 형태로 포착되고 남아 있는지를 묻는다.</p>
-  <p lang="en" style="margin-top:2.5em">The spaces of Joseon Spinning and Weaving and the rubber industry, which began on reclaimed land in Busan during the Japanese colonial period, were sites of labor exploitation and, at the same time, places where the solidarity and everyday lives of women workers accumulated. Research carried out since September 2026 around Beomil-dong, Hocheon Village, Anchang Village and Sewing Machine Alley sets the experiences of factory girls found in oral accounts and records side by side with the traces that remain in today’s alleys, place names and job advertisements.</p>
-
+<p lang="en" style="margin-top:2.5em">The spaces of Joseon Spinning and Weaving and the rubber industry, which began on reclaimed land in Busan during the Japanese colonial period, were sites of labor exploitation and, at the same time, places where the solidarity and everyday lives of women workers accumulated. Research carried out since September 2026 around Beomil-dong, Hocheon Village, Anchang Village and Sewing Machine Alley sets the experiences of factory girls found in oral accounts and records side by side with the traces that remain in today’s alleys, place names and job advertisements.</p>
 <p lang="en">Those traces run from Joseon Spinning and Weaving, founded in 1917, and the strikes of 1922, 1923 and 1930, through the <em>sida</em> (workshop assistants) and night schools of Taehwa Rubber and the community memories in oral histories of the Jobang spinning mill, to the name “Jobang-ap” (in front of Jobang), Jobang-ro, signs for “shoe materials” and the word <em>sida</em> on wall notices.</p>
-
 <p lang="en">Going beyond proof of damage and deprivation, this record asks in what forms the energy of self-determined solidarity, shaped through shift work and communal living, can be captured and still remains in today’s cityscape and in Sewing Machine Alley.</p>
-
 <p style="font-size:.85rem;color:var(--sub)">자료 출처: 국제신문 「신발의 도시 부산」(2017), 『부산근현대구술자료집 4』, 부산역사문화대전</p>
 <figure>
   <iframe src="https://www.youtube.com/embed/mqYLFSn8NRg" title="작품 영상" style="width:100%;max-width:640px;aspect-ratio:16/9;border:0" allowfullscreen></iframe>
   <figcaption>
 미싱골목 구술자료 인터뷰, 싱글채널비디오, 21분 57초, 2026</figcaption>
+</figure>
+<figure class="grid">
+  <img src="arrival2.jpg" alt="전시 전경 2">
+  <img src="arrival3.jpg" alt="전시 전경 3">
+  <img src="arrival1.jpg" alt="전시 전경 1">
+  <img src="arrival4.jpg" alt="전시 전경 4">
+  <figcaption>&lt;범일동과 주변마을, 상권으로 추적해보는 여공들의 연대 에너지&gt;, 텍스트 인쇄물, 사진 인쇄물, 패브릭 2장, 싱글채널비디오, 사운드, 21분57초, 2026 (영상 협력 김해빈)</figcaption>
 </figure>
 </section>
 
